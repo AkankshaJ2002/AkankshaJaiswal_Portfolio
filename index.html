@@ -3,98 +3,323 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Akanksha Jaiswal | Portfolio</title>
     <meta
       name="description"
-      content="Portfolio website of Akanksha Jaiswal featuring projects, skills, experience, and contact details."
+      content="Akanksha Jaiswal is an MBA student with interests in business operations, finance, and practical problem-solving."
     />
+    <meta name="theme-color" content="#f8f8f4" />
+    <title>Akanksha Jaiswal | Business &amp; Management</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="bg-blobs" aria-hidden="true">
-      <span class="blob blob-one"></span>
-      <span class="blob blob-two"></span>
-      <span class="blob blob-three"></span>
-    </div>
-
     <header class="topbar">
-      <a href="#home" class="brand">AJ</a>
-      <nav class="nav" id="navMenu" aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <a class="brand" href="#home" aria-label="Akanksha Jaiswal home">
+        <span class="brand-mark">AJ</span>
+        <span class="brand-name">AKANKSHA JAISWAL<small>PORTFOLIO</small></span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="navMenu">
         <span></span><span></span><span></span>
       </button>
+      <nav class="nav" id="navMenu" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">LET'S CONNECT</a>
     </header>
 
-    <main id="home">
-      <section class="hero reveal">
-        <p class="eyebrow" id="heroRole">Aspiring Professional</p>
-        <h1 id="heroName">Akanksha Jaiswal</h1>
-        <p class="hero-summary" id="heroSummary">
-          I build clean, human-centered digital experiences with focus on design, logic, and impact.
-        </p>
-        <div class="hero-cta">
-          <a class="btn primary" href="#projects">View Work</a>
-          <a class="btn ghost" href="#contact">Get In Touch</a>
+    <main>
+      <section class="hero section-wrap" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> HELLO, I'M</p>
+          <h1>AKANKSHA<br />JAISWAL</h1>
+          <p class="hero-role">MBA STUDENT <span>|</span> BUSINESS &amp; MANAGEMENT</p>
+          <p class="hero-summary">
+            A curious business student bringing together management learning, practical experience,
+            and thoughtful problem-solving to help organizations grow.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">EXPLORE MY WORK <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="Akanksha%20Jaiswal%20Resume.pdf" download>DOWNLOAD RESUME <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-stats" aria-label="Portfolio highlights">
+            <div><strong>03</strong><span>PROJECTS &amp; EXPERIENCES</span></div>
+            <div><strong>06</strong><span>HR QUESTIONNAIRE RESPONSES</span></div>
+            <div><strong>15+</strong><span>PARTICIPATING GROUPS</span></div>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Akanksha Jaiswal profile">
+          <span class="float-tag tag-top"><span class="tag-icon">✳</span> MANAGEMENT</span>
+          <span class="float-tag tag-side"><span class="tag-icon">↗</span> PROBLEM SOLVING</span>
+          <div class="profile-card">
+            <div class="profile-orbit">
+              <img class="profile-image" src="assets/akanksha-profile.png" alt="Portrait of Akanksha Jaiswal" />
+            </div>
+            <h2>AKANKSHA JAISWAL</h2>
+            <span class="profile-badge">MBA STUDENT</span>
+            <p class="profile-caption">BUSINESS &amp; MANAGEMENT</p>
+            <div class="profile-divider"></div>
+            <div class="profile-detail"><span>FOCUS</span><strong>Business Operations</strong></div>
+            <div class="profile-detail"><span>STRENGTH</span><strong>Practical Problem Solving</strong></div>
+            <div class="profile-detail"><span>OPEN TO</span><strong>Learning &amp; Opportunities</strong></div>
+          </div>
+          <span class="float-tag tag-bottom"><span class="tag-icon">✦</span> FINANCE</span>
         </div>
       </section>
 
-      <section class="panel reveal" id="about">
-        <h2>About</h2>
-        <p id="aboutText">
-          I am a motivated learner with a strong foundation in problem-solving, communication, and practical project execution.
-        </p>
+      <section class="section-wrap content-section" id="about">
+        <div class="section-heading">
+          <p class="section-kicker">01. A LITTLE ABOUT ME</p>
+          <h2>ABOUT ME</h2>
+          <p>Building a strong foundation in business with curiosity, collaboration, and a drive to learn.</p>
+        </div>
+        <div class="about-grid">
+          <article class="dark-card about-card">
+            <p class="card-kicker">MY STORY</p>
+            <h3>Learning business by connecting ideas to real-world work.</h3>
+            <p>
+              I am pursuing an MBA at Lovely Professional University after completing a Bachelor
+              of Business Administration. My academic journey has introduced me to marketing,
+              finance, human resources, and operations.
+            </p>
+            <p>
+              Through a customer service internship and projects in HR management and textile
+              operations, I have practiced listening, analyzing information, and suggesting
+              practical improvements. I value teamwork, clear communication, and continuous growth.
+            </p>
+            <div class="strength-list">
+              <span>✓ &nbsp; Curious and adaptable</span>
+              <span>✓ &nbsp; Collaborative team member</span>
+              <span>✓ &nbsp; Organized and detail-oriented</span>
+            </div>
+          </article>
+          <div class="about-side">
+            <article class="dark-card skill-card">
+              <h3><span class="accent-mark">⌘</span> BUSINESS &amp; PEOPLE SKILLS</h3>
+              <div class="chips">
+                <span>Problem Solving</span><span>Critical Thinking</span><span>Leadership</span>
+                <span>Teamwork</span><span>Communication</span><span>Adaptability</span>
+                <span>Time Management</span>
+              </div>
+            </article>
+            <article class="dark-card skill-card skill-card-accent">
+              <h3><span class="accent-mark">⌁</span> TOOLS &amp; INTERESTS</h3>
+              <div class="chips">
+                <span>MS Excel</span><span>MS Word</span><span>Marketing</span>
+                <span>Business Finance</span><span>HR Management</span>
+                <span>Retail Operations</span><span>Demand Forecasting</span>
+              </div>
+            </article>
+          </div>
+        </div>
       </section>
 
-      <section class="panel reveal" id="skills">
-        <h2>Skills</h2>
-        <div class="chips" id="skillsList"></div>
+      <section class="section-wrap content-section education-section" id="education">
+        <div class="section-heading">
+          <p class="section-kicker">02. ACADEMIC BACKGROUND</p>
+          <h2>EDUCATION</h2>
+          <p>Commerce and management studies, with a growing focus on business practice.</p>
+        </div>
+        <div class="education-list">
+          <article class="education-card featured-card">
+            <div class="education-topline"><span class="education-level">POSTGRADUATE</span><span class="education-state">IN PROGRESS</span></div>
+            <h3>Master of Business Administration</h3>
+            <p class="education-school">Lovely Professional University <span>·</span> Phagwara, Punjab</p>
+            <p class="education-meta">AUG 2026 — PRESENT</p>
+          </article>
+          <article class="education-card">
+            <div class="education-topline"><span class="education-level">UNDERGRADUATE</span><span class="education-state">COMPLETED</span></div>
+            <h3>Bachelor of Business Administration</h3>
+            <p class="education-school">Aryabhatta Knowledge University <span>·</span> Patna, Bihar</p>
+            <p class="education-meta">MAY 2021 — JUN 2024 <strong>CGPA: 7.63</strong></p>
+          </article>
+          <article class="education-card">
+            <div class="education-topline"><span class="education-level">INTERMEDIATE</span><span class="education-state">COMPLETED</span></div>
+            <h3>Commerce</h3>
+            <p class="education-school">Rajeshwar Lal College <span>·</span> Lakhisarai, Bihar</p>
+            <p class="education-meta">JUN 2019 — MAR 2021 <strong>70%</strong></p>
+          </article>
+          <article class="education-card">
+            <div class="education-topline"><span class="education-level">SCHOOL</span><span class="education-state">COMPLETED</span></div>
+            <h3>Matriculation</h3>
+            <p class="education-school">Nath Public School <span>·</span> Lakhisarai, Bihar</p>
+            <p class="education-meta">MAR 2013 — MAR 2019</p>
+          </article>
+        </div>
       </section>
 
-      <section class="panel reveal" id="projects">
-        <h2>Projects</h2>
-        <div class="project-grid" id="projectsList"></div>
+      <section class="section-wrap content-section" id="experience">
+        <div class="section-heading">
+          <p class="section-kicker">03. HANDS-ON LEARNING</p>
+          <h2>EXPERIENCE</h2>
+          <p>Customer service and retail operations experience from December 2023.</p>
+        </div>
+        <article class="dark-card experience-card">
+          <div class="experience-main">
+            <span class="experience-icon" aria-hidden="true">✦</span>
+            <div>
+              <p class="card-kicker">INTERNSHIP · DEC 2023</p>
+              <h3>Customer Service &amp; Retail Operations</h3>
+              <p class="experience-subtitle">Customer-facing service and day-to-day store support</p>
+              <p>
+                Gained practical exposure to retail operations and customer relationship
+                management while supporting customers and the store team.
+              </p>
+              <a
+                class="experience-letter-link"
+                href="https://drive.google.com/file/d/1yV1bykVcZ6NNELzdF4WqCjI6brAg50Vn/view"
+                target="_blank"
+                rel="noopener noreferrer"
+              >VIEW INTERNSHIP EXPERIENCE LETTER <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="responsibility-list">
+            <h4>WHAT I LEARNED</h4>
+            <p><span>✓</span> Assisted customers with product enquiries and service queries.</p>
+            <p><span>✓</span> Supported daily customer service and store operations.</p>
+            <p><span>✓</span> Helped with inventory checks and product availability.</p>
+            <p><span>✓</span> Built practical customer relationship skills.</p>
+          </div>
+        </article>
       </section>
 
-      <section class="panel reveal" id="experience">
-        <h2>Experience</h2>
-        <div class="timeline" id="experienceList"></div>
+      <section class="section-wrap content-section projects-section" id="projects">
+        <div class="section-heading">
+          <p class="section-kicker">04. SELECTED WORK</p>
+          <h2>PROJECTS</h2>
+          <p>Applying business concepts to real questions in operations, people, and marketing.</p>
+        </div>
+        <div class="project-grid">
+          <article class="dark-card project-card">
+            <div class="project-topline"><span class="project-number">01</span><span class="project-date">NOV 2026</span></div>
+            <p class="card-kicker">LIVE PROJECT · OPERATIONS</p>
+            <h3>Operational Analysis of Shree Hari Textile</h3>
+            <p>Reviewed production processes, capacity, facility layout, inventory, and demand forecasting.</p>
+            <ul>
+              <li>Applied a three-month moving average to forecast demand.</li>
+              <li>Identified operational challenges and suggested efficiency improvements.</li>
+            </ul>
+          </article>
+          <article class="dark-card project-card">
+            <div class="project-topline"><span class="project-number">02</span><span class="project-date">DEC 2026</span></div>
+            <p class="card-kicker">ACADEMIC PROJECT · HUMAN RESOURCES</p>
+            <h3>HR Connect — HR Management Application Proposal</h3>
+            <p>Explored employee communication and HR management needs at Shree Hari Textile.</p>
+            <ul>
+              <li>Analyzed questionnaire responses from six participants.</li>
+              <li>Proposed employee profiles, onboarding, and self-service features.</li>
+            </ul>
+          </article>
+          <article class="dark-card project-card">
+            <div class="project-topline"><span class="project-number">03</span><span class="project-date">DEC 2023</span></div>
+            <p class="card-kicker">INTERNSHIP PROJECT · RETAIL</p>
+            <h3>Customer Service &amp; Retail Operations</h3>
+            <p>Supported customer enquiries, store operations, and inventory availability checks.</p>
+            <ul>
+              <li>Assisted customers with product and service questions.</li>
+              <li>Built foundational experience in retail and customer relations.</li>
+            </ul>
+          </article>
+        </div>
       </section>
 
-      <section class="panel reveal" id="education">
-        <h2>Education</h2>
-        <div class="timeline" id="educationList"></div>
+      <section class="section-wrap content-section achievements-section" id="achievements">
+        <div class="section-heading">
+          <p class="section-kicker">05. MOMENTS THAT MATTER</p>
+          <h2>ACHIEVEMENTS</h2>
+          <p>Recognizing initiative, teamwork, and applied learning.</p>
+        </div>
+        <div class="achievement-grid">
+          <article class="achievement-card">
+            <span class="achievement-symbol">01</span>
+            <div><p class="card-kicker">OCT 2026 · MARKETING MANAGEMENT</p><h3>Revenue Generation Model</h3><p>Developed a revenue generation model applying marketing concepts to business revenue planning.</p></div>
+          </article>
+          <article class="achievement-card">
+            <span class="achievement-symbol">★</span>
+            <div><p class="card-kicker">MAR 2023 · TEAM ACHIEVEMENT</p><h3>First Position — College Holi Mela</h3><p>Won first place as part of a team among more than 15 participating groups during graduation.</p></div>
+          </article>
+        </div>
       </section>
 
-      <section class="panel reveal" id="contact">
-        <h2>Contact</h2>
-        <p>Let us connect for opportunities and collaborations.</p>
+      <section class="section-wrap content-section education-section" id="certifications">
+        <div class="section-heading">
+          <p class="section-kicker">06. CONTINUOUS LEARNING</p>
+          <h2>CERTIFICATIONS</h2>
+          <p>Building knowledge across finance, financial modelling, and AI literacy.</p>
+        </div>
+        <div class="cert-grid">
+          <article class="dark-card cert-card">
+            <span class="cert-icon" aria-hidden="true">✦</span>
+            <p class="card-kicker">OCT 2026</p>
+            <h3>Corporate Finance Foundations</h3>
+            <a class="coming-soon cert-link" href="https://drive.google.com/file/d/15YwQs6FaeH3w2QZpJ_VG47nTesjqAldK/view" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+          <article class="dark-card cert-card">
+            <span class="cert-icon" aria-hidden="true">✦</span>
+            <p class="card-kicker">OCT 2026</p>
+            <h3>Business Finance</h3>
+            <a class="coming-soon cert-link" href="https://drive.google.com/file/d/1Faj3QVMQ5BXEdpmwGtbIlAGVw8ZgjX4A/view?usp=sharing" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+          <article class="dark-card cert-card">
+            <span class="cert-icon" aria-hidden="true">✦</span>
+            <p class="card-kicker">OCT 2026</p>
+            <h3>Finance Modelling</h3>
+            <a class="coming-soon cert-link" href="https://drive.google.com/file/d/1FJ0wfRs6SquMm3-DT_3TinrkyoYIJqnv/view" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+          <article class="dark-card cert-card">
+            <span class="cert-icon" aria-hidden="true">✦</span>
+            <p class="card-kicker">OCT 2026</p>
+            <h3>AI Literacy Essentials</h3>
+            <a class="coming-soon cert-link" href="https://drive.google.com/file/d/1Z9VEG8tCt1U7n5zNUTkDnamvlLCTbZ-J/view" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+          <article class="dark-card cert-card">
+            <span class="cert-icon" aria-hidden="true">✦</span>
+            <p class="card-kicker">OCT 2026</p>
+            <h3>AI Productivity</h3>
+            <a class="coming-soon cert-link" href="https://drive.google.com/file/d/1AK3nbY81WCu-j48bmyHsjflFnCZ_t1hA/view" target="_blank" rel="noopener noreferrer">VIEW CERTIFICATE ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-wrap content-section contact-section" id="contact">
+        <div class="section-heading section-heading-centered">
+          <p class="section-kicker">07. GET IN TOUCH</p>
+          <h2>LET'S CONNECT</h2>
+          <p>Have an opportunity, a question, or an idea? I would love to hear from you.</p>
+        </div>
         <div class="contact-grid">
-          <a id="emailLink" href="#">Email</a>
-          <a id="githubLink" href="#" target="_blank" rel="noreferrer">GitHub</a>
-          <a id="linkedinLink" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="contact-card" href="mailto:jaiswalakanksha26@gmail.com">
+            <span class="contact-icon" aria-hidden="true">✉</span><span class="contact-label">EMAIL</span>
+            <strong>jaiswalakanksha26@gmail.com</strong><span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-card" href="tel:+918544224220">
+            <span class="contact-icon" aria-hidden="true">⌕</span><span class="contact-label">PHONE</span>
+            <strong>+91 8544224220</strong><span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/akanksha-jaiswal2026" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon contact-in">in</span><span class="contact-label">LINKEDIN</span>
+            <strong>Connect with me</strong><span class="contact-arrow" aria-hidden="true">↗</span>
+          </a>
         </div>
+        <a class="button button-primary resume-button" href="Akanksha%20Jaiswal%20Resume.pdf" download>DOWNLOAD RESUME <span aria-hidden="true">↓</span></a>
       </section>
     </main>
 
-    <footer>
-      <p>
-        <span id="footerName">Akanksha Jaiswal</span>
-        <span id="year"></span>
-      </p>
+    <footer class="footer">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">AJ</span><span class="brand-name">AKANKSHA JAISWAL<small>PORTFOLIO</small></span></a>
+      <a href="#home" class="back-to-top">BACK TO TOP ↑</a>
     </footer>
-
     <script src="script.js"></script>
   </body>
 </html>
