@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akanksha Jaiswal | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio website of Akanksha Jaiswal featuring projects, skills, experience, and contact details."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-blobs" aria-hidden="true">
+      <span class="blob blob-one"></span>
+      <span class="blob blob-two"></span>
+      <span class="blob blob-three"></span>
+    </div>
+
+    <header class="topbar">
+      <a href="#home" class="brand">AJ</a>
+      <nav class="nav" id="navMenu" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero reveal">
+        <p class="eyebrow" id="heroRole">Aspiring Professional</p>
+        <h1 id="heroName">Akanksha Jaiswal</h1>
+        <p class="hero-summary" id="heroSummary">
+          I build clean, human-centered digital experiences with focus on design, logic, and impact.
+        </p>
+        <div class="hero-cta">
+          <a class="btn primary" href="#projects">View Work</a>
+          <a class="btn ghost" href="#contact">Get In Touch</a>
+        </div>
+      </section>
+
+      <section class="panel reveal" id="about">
+        <h2>About</h2>
+        <p id="aboutText">
+          I am a motivated learner with a strong foundation in problem-solving, communication, and practical project execution.
+        </p>
+      </section>
+
+      <section class="panel reveal" id="skills">
+        <h2>Skills</h2>
+        <div class="chips" id="skillsList"></div>
+      </section>
+
+      <section class="panel reveal" id="projects">
+        <h2>Projects</h2>
+        <div class="project-grid" id="projectsList"></div>
+      </section>
+
+      <section class="panel reveal" id="experience">
+        <h2>Experience</h2>
+        <div class="timeline" id="experienceList"></div>
+      </section>
+
+      <section class="panel reveal" id="education">
+        <h2>Education</h2>
+        <div class="timeline" id="educationList"></div>
+      </section>
+
+      <section class="panel reveal" id="contact">
+        <h2>Contact</h2>
+        <p>Let us connect for opportunities and collaborations.</p>
+        <div class="contact-grid">
+          <a id="emailLink" href="#">Email</a>
+          <a id="githubLink" href="#" target="_blank" rel="noreferrer">GitHub</a>
+          <a id="linkedinLink" href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        <span id="footerName">Akanksha Jaiswal</span>
+        <span id="year"></span>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
