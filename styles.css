@@ -561,6 +561,35 @@ p {
   font-size: 0.68rem;
 }
 
+.goals-grid {
+  margin-top: 1.5rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.goal-card {
+  padding: 1.5rem;
+}
+
+.goal-card-accent {
+  border-color: var(--accent);
+}
+
+.goal-card h3 {
+  margin-bottom: 0.85rem;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.07em;
+}
+
+.goal-card p {
+  margin: 0;
+  color: #b6b8b6;
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
 .education-section {
   width: 100%;
   max-width: none;
@@ -1173,6 +1202,7 @@ p {
   }
 
   .about-grid,
+  .goals-grid,
   .experience-card,
   .achievement-grid {
     grid-template-columns: 1fr;
